@@ -157,6 +157,12 @@ With the server running and two clients logged in (Jaskaran and Rahul):
    `Username already in use. Please choose another username.` and the
    client is asked to pick a different name.
 
+## Screenshots
+
+### Multi-Client Chat And Private Messaging
+   <img width="1918" height="1015" alt="Screenshot 2026-08-09 010508" src="https://github.com/user-attachments/assets/e116a726-77d6-4ae8-a456-f7ecf8288162" />
+
+
 ## Concepts Demonstrated
 
 - TCP
